@@ -28,3 +28,6 @@ English · Shona · Chinese (HSK 2)
 ## Contact
 - Email: hororodaylove@gmail.com
 - LinkedIn: [daylove-hororo](https://www.linkedin.com/in/daylove-hororo-3a60ba377)
+- ## Resume
+- [Resume (English)](Daylove_Hororo_Resume_EN.pdf)
+- [简历 (中文)](Daylove_Hororo_Resume_ZH.pdf)
