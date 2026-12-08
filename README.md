@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Daylove Hororo
 
-<!--
-**Daylove263/Daylove263** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Student · Aspiring Data Analyst & Software Developer**
+Harare, Zimbabwe · Studying in China
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Jiangxi Institute of Science and Technology and the founder of **Pamusika Connect**, a Zimbabwe-focused digital marketplace. I enjoy turning data into insights and ideas into working software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **Programming:** Python, Java, JavaScript, SQL
+- **Data analysis:** SQL, Excel, Power BI
+- **Web:** React, JavaScript
+- **Tools:** Git, GitHub
+
+## Projects
+- **Pamusika Connect**: Founder & Developer of a digital marketplace connecting customers with local businesses and schools in Zimbabwe (launching January 2027).
+- **Unswarp**: Developer on a web project.
+
+## Experience
+- **System Developer**, AstraMinds (2024 – 2025)
+- **Director**, Lucky Horse Trading (2022 – 2024)
+
+## Awards
+- **NCDA Awards**: 2nd Prize, Provincial level (national round pending)
+
+## Languages
+English · Shona · Chinese (HSK 2)
+
+## Contact
+- Email: hororodaylove@gmail.com
+- LinkedIn: [daylove-hororo](https://www.linkedin.com/in/daylove-hororo-3a60ba377)
